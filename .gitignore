@@ -1,2 +1,4 @@
 database.db
 .vscode/settings.json
+.venv
+__pycache__
