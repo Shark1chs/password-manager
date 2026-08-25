@@ -12,7 +12,7 @@
 - Поиск по сайтам и логинам
 - Удаление ненужных записей
 
-![Version](https://img.shields.io/badge/version-v0.2.0-blue)
+![Version](https://img.shields.io/badge/version-v0.1.0-blue)
 ![Made with Python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![GitHub repo size](https://img.shields.io/github/repo-size/Apex-drive/password-manager)
