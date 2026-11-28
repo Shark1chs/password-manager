@@ -14,7 +14,7 @@ class register_class:
         self.label_sign_in = ctk.CTkLabel(self.root, text="Already have an account?", font=("Arial", 15, "bold"))
     
         self.sign_in_button = ctk.CTkLabel(self.root, text="Sign in", text_color="blue", 
-                                           font=("Arial", 15, "underline"))
+                                        font=("Arial", 15, "underline"))
         self.sign_in_button.bind("<Button-1>", lambda e: self.app.sign_in_window())
         self.button_add_record = ctk.CTkButton(self.root, text="+", width=30, height=30)
 
@@ -48,7 +48,7 @@ class register_class:
             cursor.execute('''INSERT INTO account (password, name) VALUES (?, ?)''', (self.devise_pw_entry.get(), self.name_entry.get()))
             conn.commit()
             conn.close()
-            self.app.add_recordes_window()
+            self.app.add_records_window()
 
     def name_profile(self):
         return self.name_entry.get()

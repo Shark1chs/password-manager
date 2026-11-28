@@ -1,7 +1,7 @@
 import customtkinter as ctk
 from sign_in import sign_in_class
 from register import register_class
-from add_recordes import record_class
+from add_records import record_class
 
 
 class Application:
@@ -40,7 +40,7 @@ class Application:
         self.sign_in_obj.show_widgets()
         self.register_obj.hide_widgets()
     
-    def add_recordes_window(self):
+    def add_records_window(self):
         self.record_obj.show_widgets()
 
 if __name__ == "__main__":

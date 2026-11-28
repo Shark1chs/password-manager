@@ -15,10 +15,10 @@ class sign_in_class:
                                             command=self.sign_in_account)
         self.label_sign_in = ctk.CTkLabel(self.root, text="Don't have an account?", font=("Arial", 15, "bold"))
         self.sign_in_button = ctk.CTkLabel(self.root, text="Register", text_color="blue",
-                                           font=("Arial", 15, "underline"))
+                                        font=("Arial", 15, "underline"))
         self.sign_in_button.bind("<Button-1>", lambda e: self.app.register_window())
         self.label_not_records = ctk.CTkLabel(self.root, text="You don't have any records.",
-                                              font=("Arial", 20, "bold"))
+                                            font=("Arial", 20, "bold"))
         self.button_add_record = ctk.CTkButton(self.root, text="Add record", width=120, height=40)
 
     def show_widgets(self):
@@ -56,7 +56,7 @@ class sign_in_class:
         if user:
             self.id_account_data = user[0]
             self.hide_widgets()
-            self.app.add_recordes_window()
+            self.app.add_records_window()
 
     def id_account(self):
         return self.id_account_data
